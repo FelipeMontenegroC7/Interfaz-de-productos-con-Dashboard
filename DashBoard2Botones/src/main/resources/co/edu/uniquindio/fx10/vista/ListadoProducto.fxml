@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="co.edu.uniquindio.fx10.controlador.ListadoProductoController"
+            fx:id="root">
+
+    <bottom>
+        <HBox spacing="10" alignment="CENTER_LEFT" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <children>
+                <Button text="Eliminar Producto" onAction="#onEliminarProducto"
+                        styleClass="btn-danger"/>
+            </children>
+        </HBox>
+    </bottom>
+
+    <center>
+        <VBox alignment="CENTER" fillWidth="false">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+            <TableView fx:id="tablaProductos" prefWidth="800">
+                <columns>
+                    <TableColumn fx:id="colCodigo" text="Código" prefWidth="100"/>
+                    <TableColumn fx:id="colNombre" text="Nombre" prefWidth="200"/>
+                    <TableColumn fx:id="colDescripcion" text="Descripción" prefWidth="280"/>
+                    <TableColumn fx:id="colPrecio" text="Precio" prefWidth="120"/>
+                    <TableColumn fx:id="colStock" text="Stock" prefWidth="100"/>
+                </columns>
+                <columnResizePolicy>
+                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+                </columnResizePolicy>
+            </TableView>
+        </VBox>
+    </center>
+
+</BorderPane>
